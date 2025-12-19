@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "gilroy";
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+.main{
+    background-color: #FEFEFF;
+    height: 100vh;
+    width: 100vw;
+    position: relative;
+    overflow: hidden;
+}
+
+.nav{
+
+    width: 100%;
+  
+    padding: 0px 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.left-nav{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-icon{
+    height: 80px;
+    width: 80px;
+    object-fit: cover;
+    margin-right: 15px;
+}
+
+
+.left-nav>span{
+    font-weight: 500;
+}
+
+.bookAcall{
+    font-weight: 500;
+    border-bottom: 1px solid black;
+}
+
+
+
+
+.hero{
+  width: 100%;
+  height: 100%;
+  /* background-color: red; */
+  padding:30px 50px ;
+  display: flex;
+  gap: 50px;
+}
+
+.sidebar{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* background-color: green; */
+    padding: 76px 0px;
+    align-items: center;
+}
+
+.productManager{
+    rotate: 90deg;
+    color: rgba(197, 189, 189, 0.884);
+    white-space: nowrap;
+}
+.line{
+    margin-top: 40px;
+    height: 550px;
+    width: 1px;
+    background-color: #FEFEFF;
+}
+
+.year{
+    rotate: 90deg;
+    color: rgba(163, 158, 158, 0.884);
+}
+
+
+
+
+
+.right-hero{
+    /* background-color: rgb(126, 120, 120); */
+    height: 100%;
+    width: 100%;
+    /* padding-top:70px ; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    position: relative;
+}
+
+
+.top-section{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.cardn{
+    display: flex;
+    justify-content:flex-start;
+    font-size: 32px;
+    gap: 1px;
+}
+
+.cardnumber{
+    font-size: 3rem;
+}
+
+.cardtitle{
+    font-weight: 500;
+    font-size: .9rem;
+    padding-left: 20px;
+
+}
+
+
+
+
+
+.hero-tile>h1{
+    font-weight: 500;
+    font-size: 14rem;
+    line-height: .8;
+    
+}
+
+.hero-tile>span{
+    display: inline-block;
+ 
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+
+.hero-man{
+   position: absolute;
+   right: 150px;
+   bottom: 0;
+   height: 900px;
+   object-fit: cover;
+}
